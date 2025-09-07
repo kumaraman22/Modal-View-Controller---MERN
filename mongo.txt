@@ -1,0 +1,5 @@
+// for creating a database using mongodb, we do following steps - 
+
+1. Define our Schema
+2. Create a model
+3. We can now do the CRUD operation
